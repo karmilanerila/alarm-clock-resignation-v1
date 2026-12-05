@@ -96,5 +96,5 @@ Tally: #18 4–0, #20 3–1, #6 2–2, #2 1–3, #19 0–4. **Winner: #18** (wit
 ## 7. Gate notes
 
 - Kit fetched fresh for this slug (kit.tgz, gzip tarball — not a zip); RULES.txt + competition.yaml read fully. `/requirements` and `/leaderboard` API routes exist per openapi; leaderboard fetched live (dev phase, metrics withheld, blind rounds).
-- Repo creation via `gh repo create` hit GitHub's temporary rate limit ("You have created too many repositories, too quickly") on first attempt; retried before push — see STATUS.md/commit note.
+- Repo creation via `gh repo create` BLOCKED by GitHub's temporary rate limit ("You have created too many repositories, too quickly") on 3 attempts over ~8 minutes (23:5x–00:0x WIB 5–6 Dec 2026). Repo does not exist yet; local commit `eea737829c006749b1d4a2194b8ed7a925c9e17b` is ready at `~/workspace/makefun/alarm-clock-resignation-v1/`. Coordinator must retry creation + push + About setup (homepage + topic makefun) once the limit lifts. STATUS.md updated with the blocker; no push was possible.
 - STOPPED before bundle/submit per task; coordinator bundles and submits.

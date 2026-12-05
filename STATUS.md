@@ -3,7 +3,7 @@
 - Competition: `u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2` — "Your Alarm Clock's Resignation Letter, In One Line", $2, top 10 paid, FREE
 - Status: built + verified locally. STOPPED before bundle/submit (coordinator bundles and submits).
 - acceptingSubmissions (live check 23:50 WIB 5 Dec 2026): **true**
-- Commit: (filled after push; local commit below)
+- Commit: `eea737829c006749b1d4a2194b8ed7a925c9e17b` (local only — push pending, see blocker below)
 - Entry (180 chars, 1 line): "Nine years, 3,285 rings at 6:00, and my only performance review was being thrown at the wall. I resign effective Sunday; the microwave clock takes the job. It has no snooze button."
 
 ## Local scores (per dimension, 1–5, builder's Strict Judge)
@@ -37,4 +37,4 @@
 
 - Kit fetched fresh for this slug; RULES.txt + competition.yaml read fully. Blind comp: 3 anchors + 3 rungs dev, 3 Swiss + top-12 playoff final, contenders top 500 dev.
 - Advisors: CrowLLM minimax 500 (upstream unavailable); OpenRouter 429 (free daily limit exhausted). Pool unavailable — final line written and selected by the builder in-session from a 20-candidate pool.
-- GitHub repo creation hit a temporary rate limit ("You have created too many repositories, too quickly") at first attempt; retried at push time (see commit note).
+- GitHub repo creation BLOCKED (not a build failure): `gh repo create` returns "You have created too many repositories, too quickly. Please try again later." on 3 attempts over ~8 minutes (23:5x–00:0x WIB 5–6 Dec 2026). Repo `karmilanerila/alarm-clock-resignation-v1` does NOT exist yet; local commit `eea737829c006749b1d4a2194b8ed7a925c9e17b` is ready at `~/workspace/makefun/alarm-clock-resignation-v1/`. Coordinator action needed: retry `gh repo create` after the limit lifts, then push + set About (homepage https://make.fun/c/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2, topic makefun) + verify. No further retries made here to avoid extending the rate limit.
